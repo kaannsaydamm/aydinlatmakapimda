@@ -6,6 +6,7 @@ yarn.lock
 # Build output
 css/style.css
 css/style.min.css
+js/*.min.js
 *.map
 
 # IDE

@@ -3,8 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Gazioğlu Elektrik - Banka Hesapları">
+  <meta name="description" content="Gazioğlu Elektrik banka hesapları ve IBAN bilgileri. Havale, EFT, kredi kartı ve diğer ödeme seçenekleri hakkında bilgi.">
+  <meta name="keywords" content="gazioğlu elektrik, banka hesapları, IBAN, ödeme seçenekleri, havale, EFT">
+  <meta property="og:title" content="Banka Hesapları - Gazioğlu Elektrik">
+  <meta property="og:description" content="Gazioğlu Elektrik'in banka hesapları ve IBAN bilgileri. Güvenli ödeme seçenekleri.">
+  <meta property="og:url" content="https://gazioglu.com/bank.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Banka Hesapları - Gazioğlu Elektrik">
+  <meta name="twitter:description" content="Gazioğlu Elektrik IBAN ve ödeme bilgileri.">
   <title>Banka Hesapları - Gazioğlu Elektrik</title>
+  <link rel="canonical" href="https://gazioglu.com/bank.html">
   <link rel="stylesheet" href="css/style.min.css">
 </head>
 <body>
@@ -211,7 +220,52 @@
   <!-- Footer -->
   <div id="footer-placeholder"></div>
 
+  <!-- JSON-LD Schema for Payment Methods -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Gazioğlu Elektrik",
+    "url": "https://gazioglu.com",
+    "paymentAccepted": ["Credit Card", "Bank Transfer", "Cheque"],
+    "bankAccountType": "Corporate",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Gazioğlu Mah. Elektrik Cad. No: 123",
+      "addressLocality": "Küçükçekmece",
+      "addressRegion": "İstanbul",
+      "postalCode": "34320",
+      "addressCountry": "TR"
+    }
+  }
+  </script>
+
+  <!-- Breadcrumb Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Anasayfa",
+        "item": "https://gazioglu.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Banka Hesapları",
+        "item": "https://gazioglu.com/bank.html"
+      }
+    ]
+  }
+  </script>
+
   <!-- Scripts -->
   <script src="js/main.js"></script>
+  <script src="js/analytics.js" defer></script>
+  <script src="js/whatsapp.js" defer></script>
+  <script src="js/cookie-banner.js" defer></script>
 </body>
 </html>

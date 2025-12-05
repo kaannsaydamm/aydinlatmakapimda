@@ -3,8 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Gazioğlu Elektrik - Hakkımızda">
+  <meta name="description" content="Gazioğlu Elektrik - 30+ yıldır elektrik malzemeleri sektöründe faaliyet gösteren, güvenilir ve profesyonel bir tedarikçi.">
+  <meta name="keywords" content="gazioğlu elektrik, elektrik malzemeleri, tedarikçi, hakkımızda">
+  <meta property="og:title" content="Hakkımızda - Gazioğlu Elektrik">
+  <meta property="og:description" content="30+ yıldır elektrik endüstrisine hizmet veren Gazioğlu Elektrik hakkında bilgi edinin.">
+  <meta property="og:url" content="https://gazioglu.com/about.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hakkımızda - Gazioğlu Elektrik">
+  <meta name="twitter:description" content="Gazioğlu Elektrik ile tanışın: 30+ yıllık deneyim, kaliteli ürünler, profesyonel hizmet.">
   <title>Hakkımızda - Gazioğlu Elektrik</title>
+  <link rel="canonical" href="https://gazioglu.com/about.html">
   <link rel="stylesheet" href="css/style.min.css">
 </head>
 <body>
@@ -230,7 +239,63 @@
   <!-- Footer -->
   <div id="footer-placeholder"></div>
 
+  <!-- JSON-LD Schema for Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Gazioğlu Elektrik",
+    "url": "https://gazioglu.com",
+    "logo": "https://gazioglu.com/logo.png",
+    "description": "30+ yıldır elektrik malzemeleri sektöründe faaliyet gösteren güvenilir ve profesyonel bir tedarikçi.",
+    "foundingDate": "1995",
+    "foundingLocation": {
+      "@type": "Place",
+      "name": "İstanbul, Türkiye"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Gazioğlu Mah. Elektrik Cad. No: 123",
+      "addressLocality": "Küçükçekmece",
+      "addressRegion": "İstanbul",
+      "postalCode": "34320",
+      "addressCountry": "TR"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "Customer Service",
+      "telephone": "+90-212-555-0123",
+      "email": "info@gazioglu.com"
+    }
+  }
+  </script>
+
+  <!-- Breadcrumb Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Anasayfa",
+        "item": "https://gazioglu.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Hakkımızda",
+        "item": "https://gazioglu.com/about.html"
+      }
+    ]
+  }
+  </script>
+
   <!-- Scripts -->
   <script src="js/main.js"></script>
+  <script src="js/analytics.js" defer></script>
+  <script src="js/whatsapp.js" defer></script>
+  <script src="js/cookie-banner.js" defer></script>
 </body>
 </html>

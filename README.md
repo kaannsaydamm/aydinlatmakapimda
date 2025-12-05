@@ -1,29 +1,58 @@
-# Gazioğlu Elektrik - Storefront Scaffold
+# Gazioğlu Elektrik - Premium Electrical Supplies Platform
 
-A modern, responsive e-commerce storefront for Gazioğlu Elektrik with the company's navy and orange brand palette.
+A modern, responsive, and SEO-optimized static e-commerce platform for Gazioğlu Elektrik. Built with semantic HTML, Bootstrap 5, and vanilla JavaScript featuring comprehensive marketing pages, analytics integration, and compliance layers.
+
+## ✨ New Features (Marketing & Compliance Layer)
+
+- **Dual-Form System**: General inquiries + complaint/return forms with validation
+- **Google Tag Manager Integration**: Configurable via `data-gtm-id`
+- **Facebook Pixel Tracking**: Configurable via `data-fb-pixel-id`
+- **WhatsApp Widget**: Floating button with customizable message
+- **KVKK/Cookie Consent Banner**: localStorage-based consent recording
+- **SEO Optimization**: JSON-LD schemas, meta tags, sitemap, robots.txt
+- **Privacy & Compliance Pages**: Privacy Policy and KVKK pages included
+- **Performance Optimization**: Lazy loading, JS/CSS minification, Web Vitals monitoring
+
+For detailed documentation on new features, see:
+- `CONFIGURATION.md` - Setup guide
+- `MARKETING.md` - Feature overview
+- `IMPLEMENTATION_SUMMARY.md` - Full implementation details
 
 ## Project Structure
 
 ```
 .
-├── index.html              # Homepage
+├── index.html              # Homepage (SEO optimized)
+├── about.html              # About company page (new content)
+├── contact.html            # Contact/inquiry + complaint forms
+├── bank.html               # Bank accounts and payment info
+├── privacy.html            # Privacy Policy page
+├── kvkk.html               # KVKK Compliance page
 ├── collection.html         # Product listing page
 ├── product.html            # Product detail page
-├── contact.html            # Contact/inquiry form
-├── about.html              # About company page
-├── bank.html               # Bank accounts and payment info
+├── sitemap.xml             # SEO sitemap
+├── robots.txt              # SEO robot directives
 ├── css/
 │   ├── style.scss          # Main SCSS styles (navy/orange palette)
 │   ├── style.css           # Compiled CSS
 │   └── style.min.css       # Minified CSS
 ├── js/
-│   └── main.js             # Navigation, mega menu, mobile menu
-├── lib/                    # Libraries and third-party assets
+│   ├── main.js             # Navigation, mega menu, mobile menu
+│   ├── forms.js            # Form handling and validation
+│   ├── analytics.js        # GTM & Facebook Pixel
+│   ├── whatsapp.js         # WhatsApp widget
+│   ├── cookie-banner.js    # KVKK consent banner
+│   ├── performance.js      # Performance optimization
+│   └── *.min.js            # Minified versions (auto-generated)
 ├── partials/
 │   ├── header.html         # Header with logo, search, mega menu
 │   └── footer.html         # Footer with contact info, newsletter, socials
+├── lib/                    # Libraries and third-party assets
+├── CONFIGURATION.md        # Configuration guide
+├── MARKETING.md            # Feature documentation
+├── IMPLEMENTATION_SUMMARY.md # Implementation details
 ├── package.json            # npm dependencies and scripts
-└── postcss.config.js       # PostCSS configuration for autoprefixing/minification
+└── postcss.config.js       # PostCSS configuration
 ```
 
 ## Features
@@ -64,6 +93,31 @@ A modern, responsive e-commerce storefront for Gazioğlu Elektrik with the compa
 - Skip-to-content link
 - Color contrast ratios (4.5:1 for text)
 
+## Quick Configuration
+
+### Google Tag Manager
+```html
+<html data-gtm-id="GTM-XXXXXXX">
+```
+
+### Facebook Pixel
+```html
+<html data-fb-pixel-id="1234567890">
+```
+
+### WhatsApp Widget
+```html
+<html data-whatsapp-phone="+905551234567"
+      data-whatsapp-message="Your message here">
+```
+
+### Contact Forms
+Update Formspree form IDs in `contact.html`:
+1. Get form IDs from [Formspree.io](https://formspree.io)
+2. Replace `YOUR_FORM_ID` and `YOUR_COMPLAINT_FORM_ID`
+
+**For detailed configuration, see `CONFIGURATION.md`**
+
 ## Installation
 
 ```bash
@@ -84,14 +138,23 @@ npm run dev
 
 ## Building
 
-Compile and minify CSS:
+Full production build (CSS + JS minification):
 ```bash
 npm run build
 ```
 
 This will:
 1. Compile `css/style.scss` → `css/style.css` using Sass
-2. Process with PostCSS (autoprefixer + cssnano for minification) → `css/style.min.css`
+2. Process with PostCSS (autoprefixer + cssnano) → `css/style.min.css`
+3. Minify JavaScript files (6 new files) using UglifyJS
+
+Individual commands:
+```bash
+npm run sass       # Just compile SCSS
+npm run postcss    # Just minify CSS
+npm run minify-js  # Just minify JavaScript
+npm run prod-build # Production build with checklist
+```
 
 ## Browser Support
 

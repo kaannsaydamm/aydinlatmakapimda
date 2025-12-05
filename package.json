@@ -1,22 +1,26 @@
 {
   "name": "gazioglu-elektrik",
   "version": "1.0.0",
-  "description": "Gazioğlu Elektrik Storefront - Bootstrap layout scaffold",
+  "description": "Gazioğlu Elektrik Storefront - Bootstrap layout scaffold with marketing pages, forms, analytics, and performance optimization",
   "main": "index.html",
   "scripts": {
-    "build": "npm run sass && npm run postcss",
+    "build": "npm run sass && npm run postcss && npm run minify-js",
     "sass": "sass css/style.scss css/style.css --no-source-map",
     "postcss": "postcss css/style.css -o css/style.min.css",
+    "minify-js": "uglifyjs js/main.js -o js/main.min.js && uglifyjs js/forms.js -o js/forms.min.js && uglifyjs js/analytics.js -o js/analytics.min.js && uglifyjs js/whatsapp.js -o js/whatsapp.min.js && uglifyjs js/cookie-banner.js -o js/cookie-banner.min.js && uglifyjs js/performance.js -o js/performance.min.js",
     "watch": "sass css/style.scss css/style.css --watch --no-source-map",
-    "dev": "npm run watch & live-server"
+    "dev": "npm run watch & live-server",
+    "prod-build": "npm run build && echo 'Production build complete. Remember to update form action URLs and GTM/Pixel IDs.'"
   },
   "keywords": [
     "gazioğlu",
     "elektrik",
     "storefront",
-    "bootstrap"
+    "bootstrap",
+    "marketing",
+    "e-commerce"
   ],
-  "author": "",
+  "author": "Gazioğlu Elektrik",
   "license": "Apache-2.0",
   "devDependencies": {
     "@babel/core": "^7.23.6",
@@ -26,7 +30,8 @@
     "cssnano": "^6.0.2",
     "postcss": "^8.4.32",
     "postcss-cli": "^10.1.0",
-    "sass": "^1.69.5"
+    "sass": "^1.69.5",
+    "uglify-js": "^3.17.4"
   },
   "dependencies": {
     "bootstrap-icons": "^1.11.1",
