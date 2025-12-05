@@ -1,0 +1,162 @@
+<!-- Hero Section Partial - Reusable Hero Component -->
+<section class="relative bg-gradient-to-br from-blue-50 to-indigo-100 py-20 overflow-hidden" aria-labelledby="hero-heading">
+    <!-- Background Pattern -->
+    <div class="absolute inset-0 opacity-10">
+        <div class="absolute inset-0 bg-pattern"></div>
+    </div>
+    
+    <!-- Decorative Elements -->
+    <div class="absolute top-10 left-10 w-20 h-20 bg-blue-200 rounded-full opacity-50 animate-pulse"></div>
+    <div class="absolute bottom-10 right-10 w-32 h-32 bg-indigo-200 rounded-full opacity-50 animate-pulse delay-1000"></div>
+    <div class="absolute top-1/2 right-1/4 w-16 h-16 bg-purple-200 rounded-full opacity-50 animate-pulse delay-2000"></div>
+    
+    <div class="container mx-auto px-4 relative z-10">
+        <div class="max-w-4xl mx-auto text-center">
+            <!-- Hero Heading -->
+            <h1 id="hero-heading" class="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                Illuminate Your Space with 
+                <span class="text-gradient">Premium Lighting</span>
+            </h1>
+            
+            <!-- Hero Description -->
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                Discover our curated collection of modern and timeless lighting solutions for every room in your home. Transform your space with expertly crafted fixtures that blend style and functionality.
+            </p>
+            
+            <!-- Call-to-Action Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+                <button class="btn-primary shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-200">
+                    <span class="flex items-center justify-center">
+                        Shop Now
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                        </svg>
+                    </span>
+                </button>
+                <button class="btn-secondary hover:shadow-lg transform hover:-translate-y-1 transition-all duration-200">
+                    <span class="flex items-center justify-center">
+                        View Catalog
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                        </svg>
+                    </span>
+                </button>
+            </div>
+            
+            <!-- Trust Indicators -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mt-16">
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-blue-600 mb-2">1000+</div>
+                    <div class="text-gray-600 text-sm">Premium Products</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-blue-600 mb-2">50K+</div>
+                    <div class="text-gray-600 text-sm">Happy Customers</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-blue-600 mb-2">5★</div>
+                    <div class="text-gray-600 text-sm">Average Rating</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-blue-600 mb-2">24/7</div>
+                    <div class="text-gray-600 text-sm">Customer Support</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Scroll Indicator -->
+    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+        <svg class="w-6 h-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+        </svg>
+    </div>
+</section>
+
+<!-- Alternative Hero Variant - Product Focus -->
+<section class="relative bg-white py-20 overflow-hidden" aria-labelledby="hero-product-heading">
+    <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <!-- Content Column -->
+            <div>
+                <h1 id="hero-product-heading" class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                    Transform Your Home with 
+                    <span class="text-gradient">Smart Lighting</span>
+                </h1>
+                <p class="text-xl text-gray-600 mb-8">
+                    Experience the perfect blend of innovation and elegance with our smart lighting solutions. Control ambiance, save energy, and elevate your living space.
+                </p>
+                
+                <!-- Feature List -->
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center">
+                        <svg class="w-6 h-6 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-gray-700">Energy-efficient LED technology</span>
+                    </li>
+                    <li class="flex items-center">
+                        <svg class="w-6 h-6 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-gray-700">App-controlled from anywhere</span>
+                    </li>
+                    <li class="flex items-center">
+                        <svg class="w-6 h-6 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-gray-700">Customizable colors and brightness</span>
+                    </li>
+                    <li class="flex items-center">
+                        <svg class="w-6 h-6 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-gray-700">Voice assistant compatible</span>
+                    </li>
+                </ul>
+                
+                <!-- CTA -->
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button class="btn-primary">
+                        Explore Smart Lighting
+                    </button>
+                    <button class="btn-secondary">
+                        Watch Demo
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Image Column -->
+            <div class="relative">
+                <div class="aspect-square bg-gradient-to-br from-blue-100 to-indigo-100 rounded-lg overflow-hidden shadow-2xl">
+                    <img src="https://via.placeholder.com/600x600" alt="Smart Lighting Setup" class="w-full h-full object-cover">
+                </div>
+                
+                <!-- Floating Badge -->
+                <div class="absolute -top-4 -right-4 bg-red-500 text-white px-4 py-2 rounded-full shadow-lg">
+                    <span class="font-semibold">New Arrival</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Minimal Hero Variant -->
+<section class="relative bg-gray-900 text-white py-32" aria-labelledby="hero-minimal-heading">
+    <div class="absolute inset-0 bg-black opacity-50"></div>
+    <div class="container mx-auto px-4 relative z-10">
+        <div class="max-w-3xl mx-auto text-center">
+            <h1 id="hero-minimal-heading" class="text-5xl md:text-7xl font-light mb-6">
+                Light
+                <span class="font-bold">Up</span>
+                Your Life
+            </h1>
+            <p class="text-xl text-gray-300 mb-12 max-w-2xl mx-auto">
+                Minimalist design meets maximum impact. Discover lighting that speaks volumes through simplicity.
+            </p>
+            <button class="bg-white text-gray-900 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-900">
+                Explore Collection
+            </button>
+        </div>
+    </div>
+</section>
