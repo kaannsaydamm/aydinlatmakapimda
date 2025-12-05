@@ -1,0 +1,168 @@
+<header class="header">
+  <!-- Top bar with contact info -->
+  <div class="header-top">
+    <div class="container">
+      <div class="header-top-content">
+        <div class="header-contact">
+          <span>📞 +90 (212) 555-0123</span>
+        </div>
+        <ul class="header-top-links">
+          <li><a href="/about.html">Hakkımızda</a></li>
+          <li><a href="/contact.html">İletişim</a></li>
+          <li><a href="/bank.html">Hesaplarımız</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main header -->
+  <div class="container">
+    <div class="header-main">
+      <!-- Logo -->
+      <a href="/" class="logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="32" height="32" rx="4" fill="#001F3F"/>
+          <path d="M16 8L20 16L16 24L12 16L16 8Z" fill="#FF6600"/>
+        </svg>
+        <span>Gazioğlu</span>
+      </a>
+
+      <!-- Search bar -->
+      <div class="search-bar">
+        <input type="search" placeholder="Ürün ara..." aria-label="Ürün ara">
+        <button type="submit" aria-label="Ara">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.35-4.35"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Actions -->
+      <ul class="header-actions">
+        <li>
+          <a href="#" class="action-link" title="Hesabım">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span>Hesabım</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="action-link" title="Favorilerim">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            <span>Favoriler</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="action-link" title="Sepetim">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span>Sepet</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="container">
+    <ul class="nav-menu" role="menubar">
+      <li class="nav-item">
+        <a href="/" class="nav-link" role="menuitem">Anasayfa</a>
+      </li>
+      <li class="nav-item megamenu" role="menuitem">
+        <button class="nav-link megamenu-trigger" aria-expanded="false" aria-haspopup="menu">
+          Ürünler
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 16px; height: 16px;">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+        <div class="megamenu-content" role="menu">
+          <div class="megamenu-column">
+            <div class="megamenu-title">Elektrik Malzemeleri</div>
+            <ul class="megamenu-list" role="none">
+              <li><a href="/collection.html?cat=kablolar">Kablolar</a></li>
+              <li><a href="/collection.html?cat=sigorta">Sigorta ve Aygıtlar</a></li>
+              <li><a href="/collection.html?cat=kutu">Kutu ve Munsiyeler</a></li>
+              <li><a href="/collection.html?cat=aydinlatma">Aydınlatma Ürünleri</a></li>
+            </ul>
+          </div>
+          <div class="megamenu-column">
+            <div class="megamenu-title">Endüstriyel</div>
+            <ul class="megamenu-list" role="none">
+              <li><a href="/collection.html?cat=motor">Motorlar</a></li>
+              <li><a href="/collection.html?cat=transformator">Transformatörler</a></li>
+              <li><a href="/collection.html?cat=panel">Elektrik Panoları</a></li>
+              <li><a href="/collection.html?cat=sensorler">Sensorler ve Kontrolörlü</a></li>
+            </ul>
+          </div>
+          <div class="megamenu-column">
+            <div class="megamenu-title">Güvenlik</div>
+            <ul class="megamenu-list" role="none">
+              <li><a href="/collection.html?cat=dda">DDA Koruma</a></li>
+              <li><a href="/collection.html?cat=utp">UTP Koruma</a></li>
+              <li><a href="/collection.html?cat=aydinlatma-acil">Acil Aydınlatma</a></li>
+              <li><a href="/collection.html?cat=uyari">Uyarı Sistemleri</a></li>
+            </ul>
+          </div>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="/collection.html" class="nav-link">Tüm Ürünler</a>
+      </li>
+      <li class="nav-item">
+        <a href="/about.html" class="nav-link">Hakkımızda</a>
+      </li>
+      <li class="nav-item">
+        <a href="/contact.html" class="nav-link">İletişim</a>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Mobile menu trigger -->
+<button class="mobile-menu-trigger" aria-label="Menüyü aç" style="display: none;">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <line x1="3" y1="6" x2="21" y2="6"></line>
+    <line x1="3" y1="12" x2="21" y2="12"></line>
+    <line x1="3" y1="18" x2="21" y2="18"></line>
+  </svg>
+</button>
+
+<!-- Mobile menu -->
+<div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+<nav class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-header">
+    <span class="logo" style="margin: 0;">Gazioğlu</span>
+    <button class="mobile-menu-close" aria-label="Menüyü kapat">&times;</button>
+  </div>
+  <ul class="mobile-menu-nav">
+    <li class="mobile-menu-item"><a href="/" class="mobile-menu-link">Anasayfa</a></li>
+    <li class="mobile-menu-item">
+      <button class="mobile-menu-link megamenu-trigger-mobile" style="width: 100%; text-align: left;">
+        Ürünler
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 16px; height: 16px; display: inline;">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </button>
+      <div class="megamenu-content" style="position: static; border: none; box-shadow: none; padding: 0; background-color: transparent;">
+        <a href="/collection.html?cat=kablolar" class="mobile-menu-link">Kablolar</a>
+        <a href="/collection.html?cat=sigorta" class="mobile-menu-link">Sigorta ve Aygıtlar</a>
+        <a href="/collection.html?cat=kutu" class="mobile-menu-link">Kutu ve Munsiyeler</a>
+        <a href="/collection.html?cat=aydinlatma" class="mobile-menu-link">Aydınlatma Ürünleri</a>
+        <a href="/collection.html?cat=motor" class="mobile-menu-link">Motorlar</a>
+        <a href="/collection.html?cat=transformator" class="mobile-menu-link">Transformatörler</a>
+      </div>
+    </li>
+    <li class="mobile-menu-item"><a href="/collection.html" class="mobile-menu-link">Tüm Ürünler</a></li>
+    <li class="mobile-menu-item"><a href="/about.html" class="mobile-menu-link">Hakkımızda</a></li>
+    <li class="mobile-menu-item"><a href="/contact.html" class="mobile-menu-link">İletişim</a></li>
+  </ul>
+</nav>

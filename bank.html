@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gazioğlu Elektrik - Banka Hesapları">
+  <title>Banka Hesapları - Gazioğlu Elektrik</title>
+  <link rel="stylesheet" href="css/style.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <div id="header-placeholder"></div>
+
+  <!-- Breadcrumb -->
+  <section class="container py-lg">
+    <ul class="breadcrumb">
+      <li><a href="/">Anasayfa</a></li>
+      <li><span>Banka Hesapları</span></li>
+    </ul>
+  </section>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Banka Hesaplarımız</h1>
+      <p>Güvenilir Ödeme Kanalları</p>
+    </div>
+  </section>
+
+  <!-- Bank Accounts -->
+  <section class="py-2xl">
+    <div class="container">
+      <h2 class="text-center mb-xl">Ödeme Hesaplarımız</h2>
+
+      <div style="display: grid; gap: var(--gz-spacing-xl); max-width: 800px; margin: 0 auto;">
+        <!-- Türkiye Bankası -->
+        <article class="card">
+          <div class="card-body">
+            <div style="display: flex; align-items: center; gap: var(--gz-spacing-md); margin-bottom: var(--gz-spacing-lg);">
+              <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #001F3F 0%, #003366 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--gz-orange); font-size: 32px;">
+                🏦
+              </div>
+              <div>
+                <h3 class="card-title" style="margin: 0;">Türkiye Bankası</h3>
+                <p style="margin: 0; color: var(--gz-gray-500); font-size: var(--gz-font-size-sm);">Kurumsal Hesap</p>
+              </div>
+            </div>
+
+            <div style="background-color: var(--gz-gray-50); padding: var(--gz-spacing-lg); border-radius: var(--gz-radius-lg); margin-bottom: var(--gz-spacing-lg);">
+              <div style="margin-bottom: var(--gz-spacing-md);">
+                <div style="font-size: var(--gz-font-size-sm); color: var(--gz-gray-600); margin-bottom: var(--gz-spacing-sm);">IBAN (TR)</div>
+                <div style="font-size: var(--gz-font-size-lg); font-weight: 700; color: var(--gz-navy); word-break: break-all; font-family: 'Courier New', monospace;">
+                  TR33 0010 1001 2345 6789 0123 4
+                </div>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--gz-spacing-md); margin-top: var(--gz-spacing-lg); padding-top: var(--gz-spacing-lg); border-top: 1px solid var(--gz-gray-200);">
+                <div>
+                  <div style="font-size: var(--gz-font-size-xs); color: var(--gz-gray-600); margin-bottom: var(--gz-spacing-xs);">Hesap Sahibi</div>
+                  <div style="font-weight: 600; color: var(--gz-navy);">Gazioğlu Elektrik Ltd. Şti.</div>
+                </div>
+                <div>
+                  <div style="font-size: var(--gz-font-size-xs); color: var(--gz-gray-600); margin-bottom: var(--gz-spacing-xs);">Swift/BIC</div>
+                  <div style="font-weight: 600; color: var(--gz-navy); font-family: 'Courier New', monospace;">TRBATRIS</div>
+                </div>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: var(--gz-spacing-md);">
+              <button style="flex: 1; padding: var(--gz-spacing-sm) var(--gz-spacing-md); background-color: var(--gz-navy); color: white; border: none; border-radius: var(--gz-radius-lg); cursor: pointer; font-weight: 600;" onclick="navigator.clipboard.writeText('TR33001010012345678901234')">📋 Kopyala</button>
+              <button style="flex: 1; padding: var(--gz-spacing-sm) var(--gz-spacing-md); background-color: var(--gz-orange); color: white; border: none; border-radius: var(--gz-radius-lg); cursor: pointer; font-weight: 600;">➡️ Gönder</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Garanti Bankası -->
+        <article class="card">
+          <div class="card-body">
+            <div style="display: flex; align-items: center; gap: var(--gz-spacing-md); margin-bottom: var(--gz-spacing-lg);">
+              <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #FF6600 0%, #FFB380 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 32px;">
+                🏦
+              </div>
+              <div>
+                <h3 class="card-title" style="margin: 0;">Garanti Bankası</h3>
+                <p style="margin: 0; color: var(--gz-gray-500); font-size: var(--gz-font-size-sm);">Kurumsal Hesap</p>
+              </div>
+            </div>
+
+            <div style="background-color: var(--gz-gray-50); padding: var(--gz-spacing-lg); border-radius: var(--gz-radius-lg); margin-bottom: var(--gz-spacing-lg);">
+              <div style="margin-bottom: var(--gz-spacing-md);">
+                <div style="font-size: var(--gz-font-size-sm); color: var(--gz-gray-600); margin-bottom: var(--gz-spacing-sm);">IBAN (TR)</div>
+                <div style="font-size: var(--gz-font-size-lg); font-weight: 700; color: var(--gz-navy); word-break: break-all; font-family: 'Courier New', monospace;">
+                  TR56 0062 1001 2345 6789 0123 4
+                </div>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--gz-spacing-md); margin-top: var(--gz-spacing-lg); padding-top: var(--gz-spacing-lg); border-top: 1px solid var(--gz-gray-200);">
+                <div>
+                  <div style="font-size: var(--gz-font-size-xs); color: var(--gz-gray-600); margin-bottom: var(--gz-spacing-xs);">Hesap Sahibi</div>
+                  <div style="font-weight: 600; color: var(--gz-navy);">Gazioğlu Elektrik Ltd. Şti.</div>
+                </div>
+                <div>
+                  <div style="font-size: var(--gz-font-size-xs); color: var(--gz-gray-600); margin-bottom: var(--gz-spacing-xs);">Swift/BIC</div>
+                  <div style="font-weight: 600; color: var(--gz-navy); font-family: 'Courier New', monospace;">GVTRTRSG</div>
+                </div>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: var(--gz-spacing-md);">
+              <button style="flex: 1; padding: var(--gz-spacing-sm) var(--gz-spacing-md); background-color: var(--gz-navy); color: white; border: none; border-radius: var(--gz-radius-lg); cursor: pointer; font-weight: 600;" onclick="navigator.clipboard.writeText('TR56006210012345678901234')">📋 Kopyala</button>
+              <button style="flex: 1; padding: var(--gz-spacing-sm) var(--gz-spacing-md); background-color: var(--gz-orange); color: white; border: none; border-radius: var(--gz-radius-lg); cursor: pointer; font-weight: 600;">➡️ Gönder</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- İş Bankası -->
+        <article class="card">
+          <div class="card-body">
+            <div style="display: flex; align-items: center; gap: var(--gz-spacing-md); margin-bottom: var(--gz-spacing-lg);">
+              <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #003366 0%, #004080 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--gz-orange); font-size: 32px;">
+                🏦
+              </div>
+              <div>
+                <h3 class="card-title" style="margin: 0;">İş Bankası</h3>
+                <p style="margin: 0; color: var(--gz-gray-500); font-size: var(--gz-font-size-sm);">Kurumsal Hesap</p>
+              </div>
+            </div>
+
+            <div style="background-color: var(--gz-gray-50); padding: var(--gz-spacing-lg); border-radius: var(--gz-radius-lg); margin-bottom: var(--gz-spacing-lg);">
+              <div style="margin-bottom: var(--gz-spacing-md);">
+                <div style="font-size: var(--gz-font-size-sm); color: var(--gz-gray-600); margin-bottom: var(--gz-spacing-sm);">IBAN (TR)</div>
+                <div style="font-size: var(--gz-font-size-lg); font-weight: 700; color: var(--gz-navy); word-break: break-all; font-family: 'Courier New', monospace;">
+                  TR13 0003 1001 2345 6789 0123 4
+                </div>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--gz-spacing-md); margin-top: var(--gz-spacing-lg); padding-top: var(--gz-spacing-lg); border-top: 1px solid var(--gz-gray-200);">
+                <div>
+                  <div style="font-size: var(--gz-font-size-xs); color: var(--gz-gray-600); margin-bottom: var(--gz-spacing-xs);">Hesap Sahibi</div>
+                  <div style="font-weight: 600; color: var(--gz-navy);">Gazioğlu Elektrik Ltd. Şti.</div>
+                </div>
+                <div>
+                  <div style="font-size: var(--gz-font-size-xs); color: var(--gz-gray-600); margin-bottom: var(--gz-spacing-xs);">Swift/BIC</div>
+                  <div style="font-weight: 600; color: var(--gz-navy); font-family: 'Courier New', monospace;">ISBKTRIS</div>
+                </div>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: var(--gz-spacing-md);">
+              <button style="flex: 1; padding: var(--gz-spacing-sm) var(--gz-spacing-md); background-color: var(--gz-navy); color: white; border: none; border-radius: var(--gz-radius-lg); cursor: pointer; font-weight: 600;" onclick="navigator.clipboard.writeText('TR13000310012345678901234')">📋 Kopyala</button>
+              <button style="flex: 1; padding: var(--gz-spacing-sm) var(--gz-spacing-md); background-color: var(--gz-orange); color: white; border: none; border-radius: var(--gz-radius-lg); cursor: pointer; font-weight: 600;">➡️ Gönder</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Payment Info -->
+  <section class="py-2xl" style="background-color: var(--gz-gray-50);">
+    <div class="container">
+      <h2 class="text-center mb-xl">Ödeme Bilgisi</h2>
+
+      <div class="grid grid-2">
+        <div style="background: white; padding: var(--gz-spacing-lg); border-radius: var(--gz-radius-lg); border: 1px solid var(--gz-gray-200);">
+          <h3 style="color: var(--gz-orange); margin-bottom: var(--gz-spacing-md);">Bize Para Transferi Yapın</h3>
+          <ol style="margin: 0; padding-left: var(--gz-spacing-lg); color: var(--gz-gray-700); line-height: var(--gz-line-height-relaxed);">
+            <li style="margin-bottom: var(--gz-spacing-sm);">Yukarıdaki IBAN numaralarından birini seçin</li>
+            <li style="margin-bottom: var(--gz-spacing-sm);">Bankanızdan/fintech uygulamanızdan para transferi yapın</li>
+            <li style="margin-bottom: var(--gz-spacing-sm);">Transfer referansını (Açıklama) kısmına siparişinizin numarasını yazın</li>
+            <li style="margin-bottom: var(--gz-spacing-sm);">İşlemi tamamlayın</li>
+            <li>Transferi bizim hesabımıza ulaştıktan sonra siparişiniz hazırlanmaya başlanır</li>
+          </ol>
+        </div>
+
+        <div style="background: white; padding: var(--gz-spacing-lg); border-radius: var(--gz-radius-lg); border: 1px solid var(--gz-gray-200);">
+          <h3 style="color: var(--gz-orange); margin-bottom: var(--gz-spacing-md);">Ödeme Seçenekleri</h3>
+          <ul style="margin: 0; padding: 0; list-style: none; color: var(--gz-gray-700);">
+            <li style="display: flex; align-items: center; gap: var(--gz-spacing-md); margin-bottom: var(--gz-spacing-md);">
+              <span style="color: var(--gz-orange); font-weight: bold;">✓</span>
+              <span>Havale / EFT</span>
+            </li>
+            <li style="display: flex; align-items: center; gap: var(--gz-spacing-md); margin-bottom: var(--gz-spacing-md);">
+              <span style="color: var(--gz-orange); font-weight: bold;">✓</span>
+              <span>Kredi Kartı</span>
+            </li>
+            <li style="display: flex; align-items: center; gap: var(--gz-spacing-md); margin-bottom: var(--gz-spacing-md);">
+              <span style="color: var(--gz-orange); font-weight: bold;">✓</span>
+              <span>Çek / Senet</span>
+            </li>
+            <li style="display: flex; align-items: center; gap: var(--gz-spacing-md); margin-bottom: var(--gz-spacing-md);">
+              <span style="color: var(--gz-orange); font-weight: bold;">✓</span>
+              <span>Kapıda Ödeme</span>
+            </li>
+            <li style="display: flex; align-items: center; gap: var(--gz-spacing-md); margin-bottom: var(--gz-spacing-md);">
+              <span style="color: var(--gz-orange); font-weight: bold;">✓</span>
+              <span>Hesap Açma (B2B)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="background: linear-gradient(135deg, #001F3F 0%, #003366 100%); padding: var(--gz-spacing-xl); border-radius: var(--gz-radius-lg); margin-top: var(--gz-spacing-xl); color: white; text-align: center;">
+        <h3 style="color: var(--gz-orange); margin-bottom: var(--gz-spacing-md);">Sorularınız mı var?</h3>
+        <p style="margin: 0 0 var(--gz-spacing-lg) 0; color: var(--gz-gray-100);">Ödeme konusunda sorularınız varsa lütfen bizi arayın veya e-mail gönderin.</p>
+        <a href="/contact.html" class="btn btn-secondary">İletişime Geçin</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
