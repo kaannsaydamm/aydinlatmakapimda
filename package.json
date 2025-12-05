@@ -1,0 +1,25 @@
+{
+  "name": "project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build:config": "node scripts/generate-config.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kaannsaydamm/aydinlatmakapimda.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kaannsaydamm/aydinlatmakapimda/issues"
+  },
+  "homepage": "https://github.com/kaannsaydamm/aydinlatmakapimda#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}

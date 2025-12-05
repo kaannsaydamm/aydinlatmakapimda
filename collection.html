@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koleksiyon - Aydınlatma Kapımda</title>
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1 class="logo"><a href="index.html">Aydınlatma Kapımda</a></h1>
+      <div class="search-bar">
+        <input 
+          type="search" 
+          data-search-input 
+          placeholder="Ürün ara..." 
+          class="search-input"
+          autocomplete="off">
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="collection.html">Tüm Ürünler</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="collection-header">
+        <h1 data-collection-title>Ürünler</h1>
+        <p data-collection-description></p>
+      </div>
+
+      <div class="collection-toolbar">
+        <div class="toolbar-left">
+          <span data-results-count>Yükleniyor...</span>
+        </div>
+        <div class="toolbar-right">
+          <label for="sort-select">Sırala:</label>
+          <select id="sort-select" data-sort>
+            <option value="featured">Öne Çıkanlar</option>
+            <option value="price-asc">Fiyat: Düşükten Yükseğe</option>
+            <option value="price-desc">Fiyat: Yüksekten Düşüğe</option>
+            <option value="newest">En Yeniler</option>
+            <option value="az">A-Z</option>
+            <option value="za">Z-A</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="collection-layout">
+        <aside class="collection-sidebar">
+          <div data-collection-filters></div>
+        </aside>
+
+        <div class="collection-main">
+          <div class="active-filters" data-active-filters></div>
+          <div class="product-grid" data-collection-products data-collection-handle="tum-urunler">
+            <div class="loading">Ürünler yükleniyor...</div>
+          </div>
+          <div class="pagination-container" data-collection-pagination></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 Aydınlatma Kapımda. Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script src="js/config.js" data-shopify-domain="" data-shopify-token=""></script>
+  <script src="js/api/shopifyClient.js"></script>
+  <script src="js/collection.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>

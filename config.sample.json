@@ -1,0 +1,22 @@
+{
+  "shopifyStorefrontDomain": "example-shop.myshopify.com",
+  "shopifyStorefrontAccessToken": "replace-with-access-token",
+  "apiVersion": "2023-07",
+  "homepageCollections": [
+    {
+      "handle": "featured",
+      "title": "Öne Çıkan Ürünler",
+      "target": "[data-featured-grid]"
+    },
+    {
+      "handle": "firsat",
+      "title": "Fırsat Ürünleri",
+      "target": "[data-deal-grid]"
+    }
+  ],
+  "defaultCollectionHandle": "tum-urunler",
+  "collectionPageSize": 12,
+  "maxCollectionProducts": 120,
+  "searchSuggestionLimit": 5,
+  "metafieldFilterNamespace": "custom"
+}
