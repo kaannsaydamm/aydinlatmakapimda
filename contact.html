@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gazioğlu Elektrik - İletişim">
+  <title>İletişim - Gazioğlu Elektrik</title>
+  <link rel="stylesheet" href="css/style.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <div id="header-placeholder"></div>
+
+  <!-- Breadcrumb -->
+  <section class="container py-lg">
+    <ul class="breadcrumb">
+      <li><a href="/">Anasayfa</a></li>
+      <li><span>İletişim</span></li>
+    </ul>
+  </section>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>İletişim</h1>
+      <p>Bizimle İletişime Geçin</p>
+    </div>
+  </section>
+
+  <!-- Contact Content -->
+  <section class="py-2xl">
+    <div class="container">
+      <div class="grid grid-2">
+        <!-- Contact Form -->
+        <div>
+          <h2 style="margin-bottom: var(--gz-spacing-lg);">Bize Yazın</h2>
+          <form style="display: flex; flex-direction: column; gap: var(--gz-spacing-lg);">
+            <div>
+              <label for="name" style="display: block; margin-bottom: var(--gz-spacing-sm); font-weight: 600; color: var(--gz-navy);">Ad Soyad *</label>
+              <input type="text" id="name" name="name" required style="width: 100%; padding: var(--gz-spacing-sm) var(--gz-spacing-md); border: 1px solid var(--gz-gray-300); border-radius: var(--gz-radius-lg); font-size: var(--gz-font-size-base); font-family: inherit;">
+            </div>
+
+            <div>
+              <label for="email" style="display: block; margin-bottom: var(--gz-spacing-sm); font-weight: 600; color: var(--gz-navy);">Email *</label>
+              <input type="email" id="email" name="email" required style="width: 100%; padding: var(--gz-spacing-sm) var(--gz-spacing-md); border: 1px solid var(--gz-gray-300); border-radius: var(--gz-radius-lg); font-size: var(--gz-font-size-base); font-family: inherit;">
+            </div>
+
+            <div>
+              <label for="phone" style="display: block; margin-bottom: var(--gz-spacing-sm); font-weight: 600; color: var(--gz-navy);">Telefon</label>
+              <input type="tel" id="phone" name="phone" style="width: 100%; padding: var(--gz-spacing-sm) var(--gz-spacing-md); border: 1px solid var(--gz-gray-300); border-radius: var(--gz-radius-lg); font-size: var(--gz-font-size-base); font-family: inherit;">
+            </div>
+
+            <div>
+              <label for="subject" style="display: block; margin-bottom: var(--gz-spacing-sm); font-weight: 600; color: var(--gz-navy);">Konu *</label>
+              <input type="text" id="subject" name="subject" required style="width: 100%; padding: var(--gz-spacing-sm) var(--gz-spacing-md); border: 1px solid var(--gz-gray-300); border-radius: var(--gz-radius-lg); font-size: var(--gz-font-size-base); font-family: inherit;">
+            </div>
+
+            <div>
+              <label for="message" style="display: block; margin-bottom: var(--gz-spacing-sm); font-weight: 600; color: var(--gz-navy);">Mesaj *</label>
+              <textarea id="message" name="message" rows="5" required style="width: 100%; padding: var(--gz-spacing-sm) var(--gz-spacing-md); border: 1px solid var(--gz-gray-300); border-radius: var(--gz-radius-lg); font-size: var(--gz-font-size-base); font-family: inherit; resize: vertical;"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-secondary">📧 Gönder</button>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div style="padding: var(--gz-spacing-lg); background-color: var(--gz-gray-50); border-radius: var(--gz-radius-lg);">
+          <h2 style="margin-bottom: var(--gz-spacing-xl);">İletişim Bilgilerimiz</h2>
+
+          <!-- Address -->
+          <div style="margin-bottom: var(--gz-spacing-xl);">
+            <h3 style="font-size: var(--gz-font-size-lg); color: var(--gz-orange); margin-bottom: var(--gz-spacing-md); display: flex; align-items: center; gap: var(--gz-spacing-sm);">
+              📍 Adres
+            </h3>
+            <p style="color: var(--gz-gray-700); margin: 0;">
+              Gazioğlu Mah. Elektrik Cad. No: 123<br>
+              34320 Küçükçekmece<br>
+              İstanbul, Türkiye
+            </p>
+          </div>
+
+          <!-- Phone -->
+          <div style="margin-bottom: var(--gz-spacing-xl);">
+            <h3 style="font-size: var(--gz-font-size-lg); color: var(--gz-orange); margin-bottom: var(--gz-spacing-md); display: flex; align-items: center; gap: var(--gz-spacing-sm);">
+              📞 Telefon
+            </h3>
+            <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--gz-spacing-sm);">
+              <li><a href="tel:+902125550123" style="color: var(--gz-navy); text-decoration: none;">+90 (212) 555-0123</a></li>
+              <li><a href="tel:+902125550456" style="color: var(--gz-navy); text-decoration: none;">+90 (212) 555-0456</a></li>
+              <li style="color: var(--gz-gray-600); font-size: var(--gz-font-size-sm);">Pazartesi-Cuma: 08:00-17:00</li>
+            </ul>
+          </div>
+
+          <!-- Email -->
+          <div style="margin-bottom: var(--gz-spacing-xl);">
+            <h3 style="font-size: var(--gz-font-size-lg); color: var(--gz-orange); margin-bottom: var(--gz-spacing-md); display: flex; align-items: center; gap: var(--gz-spacing-sm);">
+              ✉️ Email
+            </h3>
+            <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--gz-spacing-sm);">
+              <li><a href="mailto:info@gazioglu.com" style="color: var(--gz-navy); text-decoration: none;">info@gazioglu.com</a></li>
+              <li><a href="mailto:sales@gazioglu.com" style="color: var(--gz-navy); text-decoration: none;">sales@gazioglu.com</a></li>
+            </ul>
+          </div>
+
+          <!-- Business Hours -->
+          <div style="background-color: white; padding: var(--gz-spacing-lg); border-radius: var(--gz-radius-lg); border-left: 4px solid var(--gz-orange);">
+            <h4 style="font-size: var(--gz-font-size-base); color: var(--gz-navy); margin-bottom: var(--gz-spacing-md);">Çalışma Saatleri</h4>
+            <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--gz-spacing-sm); font-size: var(--gz-font-size-sm); color: var(--gz-gray-700);">
+              <li><strong>Pazartesi - Cuma:</strong> 08:00 - 17:00</li>
+              <li><strong>Cumartesi:</strong> 09:00 - 13:00</li>
+              <li><strong>Pazar:</strong> Kapalı</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-2xl" style="background-color: var(--gz-gray-50);">
+    <div class="container">
+      <h2 class="text-center mb-xl">Sıkça Sorulan Sorular</h2>
+
+      <div style="max-width: 600px; margin: 0 auto; display: flex; flex-direction: column; gap: var(--gz-spacing-lg);">
+        <details style="border: 1px solid var(--gz-gray-300); border-radius: var(--gz-radius-lg); overflow: hidden;">
+          <summary style="padding: var(--gz-spacing-lg); background-color: white; cursor: pointer; font-weight: 600; color: var(--gz-navy); display: flex; justify-content: space-between; align-items: center;">
+            Ürünleriniz kaç günde teslim edilir?
+            <span>+</span>
+          </summary>
+          <div style="padding: var(--gz-spacing-lg); background-color: var(--gz-white); border-top: 1px solid var(--gz-gray-200); color: var(--gz-gray-700);">
+            İstanbul içi siparişler 1 gün, Türkiye'nin diğer bölgeleri için 2-3 gün içerisinde kargo ile gönderilmektedir.
+          </div>
+        </details>
+
+        <details style="border: 1px solid var(--gz-gray-300); border-radius: var(--gz-radius-lg); overflow: hidden;">
+          <summary style="padding: var(--gz-spacing-lg); background-color: white; cursor: pointer; font-weight: 600; color: var(--gz-navy); display: flex; justify-content: space-between; align-items: center;">
+            Toptan satış için nasıl iletişime geçerim?
+            <span>+</span>
+          </summary>
+          <div style="padding: var(--gz-spacing-lg); background-color: var(--gz-white); border-top: 1px solid var(--gz-gray-200); color: var(--gz-gray-700);">
+            Toptan satış için sales@gazioglu.com adresine e-mail gönderebilir veya +90 (212) 555-0456 numarasını arayabilirsiniz.
+          </div>
+        </details>
+
+        <details style="border: 1px solid var(--gz-gray-300); border-radius: var(--gz-radius-lg); overflow: hidden;">
+          <summary style="padding: var(--gz-spacing-lg); background-color: white; cursor: pointer; font-weight: 600; color: var(--gz-navy); display: flex; justify-content: space-between; align-items: center;">
+            Ürünler orijinal mi?
+            <span>+</span>
+          </summary>
+          <div style="padding: var(--gz-spacing-lg); background-color: var(--gz-white); border-top: 1px solid var(--gz-gray-200); color: var(--gz-gray-700);">
+            Evet, satışa sunduğumuz tüm ürünler orijinal ve sertifikali ürünlerdir. Tüm ürünler TS ve uluslararası standartlara uygunluk görmüştür.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

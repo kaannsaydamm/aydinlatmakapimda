@@ -1,0 +1,35 @@
+{
+  "name": "gazioglu-elektrik",
+  "version": "1.0.0",
+  "description": "Gazioğlu Elektrik Storefront - Bootstrap layout scaffold",
+  "main": "index.html",
+  "scripts": {
+    "build": "npm run sass && npm run postcss",
+    "sass": "sass css/style.scss css/style.css --no-source-map",
+    "postcss": "postcss css/style.css -o css/style.min.css",
+    "watch": "sass css/style.scss css/style.css --watch --no-source-map",
+    "dev": "npm run watch & live-server"
+  },
+  "keywords": [
+    "gazioğlu",
+    "elektrik",
+    "storefront",
+    "bootstrap"
+  ],
+  "author": "",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@babel/core": "^7.23.6",
+    "@babel/preset-env": "^7.23.6",
+    "autoprefixer": "^10.4.16",
+    "bootstrap": "^5.3.2",
+    "cssnano": "^6.0.2",
+    "postcss": "^8.4.32",
+    "postcss-cli": "^10.1.0",
+    "sass": "^1.69.5"
+  },
+  "dependencies": {
+    "bootstrap-icons": "^1.11.1",
+    "lucide": "^0.294.0"
+  }
+}
